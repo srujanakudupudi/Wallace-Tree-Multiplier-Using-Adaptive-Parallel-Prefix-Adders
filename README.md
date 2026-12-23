@@ -34,6 +34,19 @@ Project Status
 - Verilog design completed
 - Functional simulation completed
 - FPGA implementation: Not performed
+- Simulation Results
+
+Testbench Verification
+
+"Simulation Test Results" (stimulation_test_results.jpg)
+
+Result: All 256 test cases passed successfully with zero mismatches.
+
+Vivado Waveform
+
+"Vivado Waveform" (waveform_verification.jpg)
+
+The waveform demonstrates the input operands and corresponding multiplication output.
 
 Author
 
